@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <title>Life Dashboard</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="logo">Life Dashboard</div>
+
+      <button
+        id="themeToggle"
+        class="themetoggle"
+        type="button"
+        aria-label="Toggle theme"
+      >
+        <span class="theme-icon" aria-hidden="true"></span>
+      </button>
+    </header>
+
+    <section class="greetingsection">
+      <div id="timeDisplay" class="timedisplay">00:00</div>
+      <div id="dateDisplay" class="datedisplay">Loading...</div>
+      <div id="greetingText" class="greetingtext">Hello!</div>
+
+      <div class="namesetting">
+        <input
+          type="text"
+          id="userNameInput"
+          placeholder="Enter your name"
+        />
+        <button id="saveNameBtn" type="button">Save</button>
+      </div>
+    </section>
+
+    <main class="maingrid">
+      <section class="timersection section">
+        <h2 class="sectiontitle">Focus Timer</h2>
+
+        <div class="timercontainer">
+          <div id="timerDisplay" class="timerdisplay">25:00</div>
+
+          <div class="timerprogress">
+            <div
+              id="timerProgressBar"
+              class="timerprogressbar"
+              style="width: 100%;"
+            ></div>
+          </div>
+
+          <div class="timercontrols">
+            <button
+              id="startTimerBtn"
+              class="timerbtn timerbtnprimary"
+              type="button"
+            >
+              Start
+            </button>
+            <button
+              id="stopTimerBtn"
+              class="timerbtn timerbtnsecondary"
+              type="button"
+            >
+              Stop
+            </button>
+            <button
+              id="resetTimerBtn"
+              class="timerbtn timerbtnsecondary"
+              type="button"
+            >
+              Reset
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="todosection section">
+        <h2 class="sectiontitle">Tasks</h2>
+
+        <div class="todoinputcontainer">
+          <input
+            type="text"
+            id="todoInput"
+            placeholder="Add a new task..."
+          />
+          <button id="addTodoBtn" class="addbtn" type="button">+</button>
+        </div>
+
+        <div class="todocontrols">
+          <select id="sortSelect" class="sortselect">
+            <option value="newest">Newest first</option>
+            <option value="oldest">Oldest first</option>
+            <option value="alphabetical">A–Z</option>
+            <option value="completed">Completed last</option>
+          </select>
+          <div id="taskCount" class="taskcount">0 active · 0 total</div>
+        </div>
+
+        <ul id="todoList" class="todolist">
+        </ul>
+      </section>
+
+      <section class="linkssection section">
+        <h2 class="sectiontitle">Quick Links</h2>
+
+        <div class="linksinputcontainer">
+          <input
+            type="text"
+            id="linkNameInput"
+            placeholder="Link name"
+          />
+          <input
+            type="text"
+            id="linkUrlInput"
+            placeholder="https://example.com"
+          />
+          <button id="addLinkBtn" class="addbtn" type="button">Add</button>
+        </div>
+
+        <div id="linksContainer" class="linkscontainer">
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
